@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12",
+  "totalCharityDistributed": "—",
+  "totalDevReinvested": "—",
+  "months": [
+    {
+      "id": "2027-01",
+      "periodLabel": {
+        "en": "Launch Cycle • 2027",
+        "tr": "İlk Yayın Dönemi • 2027",
+        "ar": "فترة الإطلاق الأولى • 2027",
+        "id": "Periode Peluncuran • 2027",
+        "de": "Startphase • 2027",
+        "fr": "Période de Lancement • 2027"
+      },
+      "status": "upcoming",
+      "grossIncome": "—",
+      "storeFeesAndTax": "—",
+      "netIncome": "—",
+      "charityAmount40": "40%",
+      "devAmount60": "60%",
+      "note": {
+        "en": "The first semi-annual transparency report will be published after Qura's first 6 months live.",
+        "tr": "İlk 6 aylık şeffaflık raporu ve hayır aktarım makbuzları, Qura'nın yayındaki ilk 6 ayı dolduğunda burada yayınlanacaktır.",
+        "ar": "سيتم نشر أول تقرير شفافية نصف سنوي بعد إتمام أول 6 أشهر من الإطلاق.",
+        "id": "Laporan transparansi 6 bulanan pertama akan dipublikasikan setelah 6 bulan pertama rilis.",
+        "de": "Der erste halbjährliche Transparenzbericht wird nach den ersten 6 Monaten veröffentlicht.",
+        "fr": "Le premier rapport semestriel sera publié après les 6 premiers mois suivant le lancement."
+      },
+      "transfers": [
+        {
+          "recipient": {
+            "en": "Palestine Humanitarian Relief (Verified Charities)",
+            "tr": "Filistin İnsani Yardım Çalışmaları (Resmî Hayır Kurumları)",
+            "ar": "الإغاثة الإنسانية لفلسطين",
+            "id": "Bantuan Kemanusiaan Palestina",
+            "de": "Humanitäre Hilfe für Palästina",
+            "fr": "Aide humanitaire pour la Palestine"
+          },
+          "area": "palestine",
+          "amountText": "20% Net",
+          "date": "2027"
+        },
+        {
+          "recipient": {
+            "en": "Quran Memorization (Hifz) Schools — Türkiye & Global",
+            "tr": "Hafız Yetiştirme Kursları — Türkiye & Küresel",
+            "ar": "مراكز تحفيظ القرآن الكريم — تركيا والعالم",
+            "id": "Pesantren Tahfidz Al-Qur'an — Turki & Global",
+            "de": "Hifz-Schulen — Türkei & Weltweit",
+            "fr": "Écoles de Hifz — Turquie & International"
+          },
+          "area": "hifz",
+          "amountText": "20% Net",
+          "date": "2027"
+        }
+      ]
+    }
+  ]
+}
